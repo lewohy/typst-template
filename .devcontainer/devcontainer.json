@@ -1,7 +1,7 @@
 // For format details, see https://aka.ms/devcontainer.json. For config options, see the
 // README at: https://github.com/devcontainers/templates/tree/main/src/cpp
 {
-    "name": "CSE3309",
+    "name": "Typst",
     "image": "ghcr.io/lewohy/typst-container:latest",
     "initializeCommand": "docker pull ghcr.io/lewohy/typst-container:latest",
     "customizations": {
