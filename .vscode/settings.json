@@ -1,0 +1,14 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/CVS": true
+    },
+    "hide-files.files": [],
+    "remote.extensionKind": {
+        "myriad-dreamin.tinymist": ["workspace"]
+    }
+}
